@@ -49,7 +49,7 @@ fastAPI/
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/isamadafridi/fastAPI
 cd fastAPI
 ```
 
@@ -164,6 +164,11 @@ Currently, student records are stored in a Python dictionary.
 
 **Abdul Samad Afridi**
 
-GitHub: https://github.com/isamadafridi
+[Portfolio](https://isamadafridi.vercel.app) |
+[LinkedIn](https://www.linkedin.com/in/isamadafridi) |
+[GitHub](https://github.com/isamadafridi) |
 
-Portfolio: https://isamadafridi.vercel.app
+
+
+
+
