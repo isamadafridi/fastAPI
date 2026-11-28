@@ -166,7 +166,7 @@ Currently, student records are stored in a Python dictionary.
 
 [Portfolio](https://isamadafridi.vercel.app) |
 [LinkedIn](https://www.linkedin.com/in/isamadafridi) |
-[GitHub](https://github.com/isamadafridi) |
+[GitHub](https://github.com/isamadafridi)
 
 
 
